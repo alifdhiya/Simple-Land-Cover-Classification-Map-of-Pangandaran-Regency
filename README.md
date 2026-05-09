@@ -1,0 +1,1 @@
+# Simple-Land-Cover-Classification-Map-of-Pangandaran-Regency
